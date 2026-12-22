@@ -27,6 +27,7 @@ Feed the same bytes into a libghostty-vt terminal and print its screen grid as p
 
 - **Learn:** bytes are a stream; the screen is state that only exists after parsing.
 - **Done when:** running `htop` produces a readable text snapshot of its screen.
+- **Directory:** [m2_headless_terminal](m2_headless_terminal/). Status: done.
 
 ## 3. Split into server and client
 

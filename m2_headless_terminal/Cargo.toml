@@ -1,0 +1,9 @@
+[package]
+name = "m2_headless_terminal"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+libc = "0.2.192"
+libghostty-vt = "=0.2.2"
+nix = { version = "0.32.0", features = ["term", "process", "poll", "fs"] }

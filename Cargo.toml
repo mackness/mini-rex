@@ -2,4 +2,4 @@
 # or `cargo run` from inside its directory.
 [workspace]
 resolver = "3"
-members = ["m1_byte_spy"]
+members = ["m1_byte_spy", "m2_headless_terminal"]
