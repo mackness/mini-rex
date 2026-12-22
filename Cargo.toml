@@ -1,0 +1,5 @@
+# One Cargo package per milestone. Run one with `cargo run -p <name>`,
+# or `cargo run` from inside its directory.
+[workspace]
+resolver = "3"
+members = ["m1_byte_spy"]
